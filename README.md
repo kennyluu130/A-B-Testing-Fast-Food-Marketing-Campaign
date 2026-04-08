@@ -66,3 +66,6 @@ We used **T-Values** (size of difference) and **P-Values** (probability of rando
 
 ---
 **Tech Stack:** Python, Pandas, Scipy (Stats), Matplotlib, Seaborn.
+
+---
+**Installation and Usage:** Before running the notebook, make sure to install all necessary packages using pip.
