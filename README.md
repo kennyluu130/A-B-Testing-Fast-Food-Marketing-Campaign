@@ -65,7 +65,7 @@ We used **T-Values** (size of difference) and **P-Values** (probability of rando
 4.  **Rollout:** Deploy the chosen winner (1 or 3) across all markets to maximize revenue.
 
 ---
-**Tech Stack:** Python, Pandas, Scipy (Stats), Matplotlib, Seaborn.
+**Tech Stack:** Python, Pandas, Scipy (Stats), Matplotlib.
 
 ---
 **Installation and Usage:** Before running the notebook, make sure to install all necessary packages using pip.
